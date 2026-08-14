@@ -47,6 +47,22 @@ $ go run . -all 5.1 3.5 1.4 0.2 6.4 3.2 4.5 1.5 7.7 3.8 6.7 2.2
 Give any multiple of four numbers; each group of four is one flower. Omit
 `-all` to print only the winning species.
 
+With no measurements it samples random flowers from `data/iris.csv` and
+checks each prediction against the class recorded in the CSV:
+
+```
+$ go run . -n 5
+(5.2, 3.4, 1.4, 0.2): setosa (99.8%) ok
+(6.1, 3, 4.6, 1.4): versicolor (98.9%) ok
+(5.6, 2.8, 4.9, 2): virginica (98.5%) ok
+(4.9, 2.4, 3.3, 1): versicolor (98.6%) ok
+(6.9, 3.2, 5.7, 2.3): virginica (99.8%) ok
+5/5 correct (100.0%)
+```
+
+`-n` picks the sample size (default 10; `-n 150` scores the whole dataset)
+and `-data` points at a different CSV.
+
 ## License
 
 MIT
