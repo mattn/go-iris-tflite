@@ -1,5 +1,11 @@
 # go-iris-tflite
 
+> **This repository is archived.** TensorFlow Lite has been succeeded by
+> LiteRT, and this project now lives on as
+> [go-iris-litert](https://github.com/mattn/go-iris-litert), which runs the
+> same model with [go-litert](https://github.com/mattn/go-litert) and
+> builds without cgo.
+
 Classify iris flowers as setosa, versicolor or virginica from four
 measurements with a neural network, in Go only.
 
